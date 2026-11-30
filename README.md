@@ -1,5 +1,7 @@
 # Refurbished Electricity - Minecraft Mod (Addon for MrCrayfish's Furniture Mod: Refurbished)
 
+| [Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/refurbished-electricity) | [Download on Modrinth](https://modrinth.com/mod/refurbished-electricity) |
+|------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
 ### Fast electricity networks
 
 Refurbished Electricity reworks the ticking system for the electricity-related blocks in MrCrayfish's Furniture Mod: Refurbished.
@@ -37,3 +39,17 @@ Refurbished Electricity is recommended if
 Refurbished Electricity is not recommended if
 - you want the electricity network to be 100% reliable (I can't guarantee that everything works functionally the same. If something doesn't, please [report](https://github.com/Quatryl23/Refurbished-Electricity/issues) the issue)
 - you want full compatibility (I don't know any mod that affects the electricity system of MrCrayfish's Furniture Mod: Refurbished, but maybe there are some) 
+
+### Ticking comparison (Mesophil's Cities Classic)
+**Without Refurbished Electricity installed:**
+![comparison_without.png](images/comparison_without.png)
+**With Refurbished Electricity installed:**
+![comparison_with.png](images/comparison_with.png)
+
+**Mods used for the comparison:** Mesophil's Cities Classic and its dependencies, Spark, Refurbished Electricity
+
+_The comparison was made by joining a singleplayer world with the same seed twice, tping to the same coordinates,
+entering the city dimension (which contains many electricity-related blocks) and then running the Spark
+tick profiler for 2 minutes while standing still. As you can see by the differences in other mods' ticking times,
+this is not a perfect comparison and ticking times highly depend on player count, render distances, player movement,
+number of electricity blocks etc._
